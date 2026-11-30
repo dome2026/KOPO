@@ -939,34 +939,6 @@ https://otte.cache.aiv-cdn.net/sin-nitro/live/dash/enc/y3mtc7phj2/out/v1/a48ab8d
 #KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
 https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd
 
-#EXTINF:-1 tvg-logo="" ,DAZN
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=4a176ad0ebdbd0389a7be7c571e3aed9:67a865b79a674d37bc895d3bf81692c3
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zkvbddmc8u/out/v1/507255da124c470cb60bb56e2c72aa68/cenc.mpd
-
-#EXTINF:-1 tvg-logo="" ,
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=97aa59e6533ccb9e0c845f89c7f62d5b:7398f993c14ef74b98fd7e46dc9efcad
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tpns1yvlrb/out/v1/9d085d12e0d543a7ac61f3952596b74b/cenc.mpd
-
-#EXTINF:-1 tvg-logo="" ,DAZN
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=28f3c2ecfc7dcaa8022f0ad16162f49d:8bc55933c092bbed4ea49c16fce9d1ec
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rqtine63tt/out/v1/3c670fa866854b08ba181b2bc86a8249/cenc.mpd
-
-#EXTINF:-1 tvg-logo="" ,NFL
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd
-
 #EXTINF:-1 tvg-logo="" ,
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
