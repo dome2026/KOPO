@@ -991,17 +991,19 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/
 #KODIPROP:inputstream.adaptive.license_key=f86038a199fe19ebfcf62fcdc5c84166:a8299b1005da0e4909a36c44cf0d6204
 https://live-pv-ta.amazon.fastly-edge.com/iad-nitro/live/clients/dash/enc/i9zfpopmu6/out/v1/adeb7ffaf8ec45c9913e4423a1ffd98f/cenc.mpd
 
-#EXTINF:-1 tvg-logo="" ,
+#EXTINF:-1 tvg-logo="" ,TV Globo Rio de Janeiro 🇧🇷
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=
+#KODIPROP:inputstream.adaptive.license_key=fe2f6c667b018f9a6a6f8ebcc8630022:93d7a7e1a974817796f6c811eba99d04
+https://srv-mileto103.glbcdn.net/live/1/TVGLOBORJ/DASH_STD/TVGLOBORJ.mpd
 
-#EXTINF:-1 tvg-logo="" ,
+#EXTINF:-1 tvg-logo="" ,TV Globo São Paulo 🇧🇷
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=
+#KODIPROP:inputstream.adaptive.license_key=69566c5d677e73c757d6e89210960022:380e1d5d90fdee66e9fe7dd0b604ac32
+https://srv-mileto103.glbcdn.net/live/1/GLOBOSPO/DASH_STD/GLOBOSPO.mpd
 
 #EXTINF:-1 tvg-logo="" ,
 #KODIPROP:inputstream=inputstream.adaptive
